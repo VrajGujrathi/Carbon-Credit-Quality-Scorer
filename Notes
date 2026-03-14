@@ -1,0 +1,18 @@
+1.This prints the exact path Python is running from. Note it down — it matters when we set up the virtual environment.
+python -c "import sys; print(sys.executable)"]
+------------------------C:\Program Files\Python313\python.exe-------------------------
+
+2. Create the Virtual Environment : python -m venv venv
+
+3. Mind Map : tree /F
+
+4. Activate Virtual Environment : venv\Scripts\activate
+
+5. Why Git?
+Think of Git as a save system for your code — like checkpoints in a video game.
+The rule of thumb is: commit code and config, never data or generated files.
+
+Why does this matter for you specifically?
+Two reasons:
+1. When you deploy this project later — whether on GitHub, a server, or Streamlit — Git is how the code gets there. Starting with Git now means zero extra work later.
+2. Portfolio — every serious developer's GitHub shows their commit history. A project with clean, well-messaged commits tells a hiring manager you work like a professional, not a student.
