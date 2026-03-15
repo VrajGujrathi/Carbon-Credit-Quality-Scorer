@@ -1,0 +1,6 @@
+venv/
+data/raw/
+__pycache__/
+*_pyc 
+.vscode/
+outputs_/
