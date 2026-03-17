@@ -19,3 +19,14 @@ B.Portfolio — every serious developer's GitHub shows their commit history. A p
 
 6.What is Verra?
 Verra is the organization that runs the Verified Carbon Standard (VCS) — the world's largest voluntary carbon crediting program. Every carbon project that wants to issue credits under VCS must register on their public registry.
+
+7.Missing and error values:
+Missing values — three problems to solve
+ColumnMissingWhat it meansAFOLU Activities959 out of 116582% empty — nearly useless, we'll drop this column entirelyProject Registration Date408Almost half missing — we'll fill with "Unknown"Crediting Period Start Date483Same — we'll handle carefully in scoringCrediting Period End Date483SameRegion45Small gap — easy to fill
+
+Project Type column — messy multi-values
+Look at entries like:
+Energy industries (renewable/non-renewable sources); Waste handling and disposal
+Some projects have multiple types joined by semicolons. For scoring we'll take only the first type listed — that's the primary classification.
+
+8.parse_dates tells pandas to automatically convert those columns to datetime objects instead of plain text 

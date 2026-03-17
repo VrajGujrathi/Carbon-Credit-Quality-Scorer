@@ -1,0 +1,29 @@
+methodology_code,methodology_name,category,risk_tier,risk_score
+AMS-I.D.,Small-scale renewable energy generation,Renewable Energy,medium,62
+ACM0002,Grid-connected renewable electricity,Renewable Energy,medium,65
+VMR0006,Avoided unplanned deforestation and degradation,Forestry,low,78
+AR-ACM0003,Afforestation and reforestation,Forestry,low,72
+AMS-I.C.,Thermal energy for the user with or without electricity,Energy Efficiency,medium,58
+VM0047,Afforestation reforestation and revegetation,Forestry,low,80
+VM0042,Improved agricultural land management,Agriculture,medium,55
+AMS-II.G.,Energy efficiency measures in thermal applications,Energy Efficiency,high,35
+AMS-II.J.,Demand-side energy efficiency in buildings,Energy Efficiency,medium,48
+VM0017,Adoption of sustainable agricultural land management,Agriculture,medium,60
+AMS-II.C.,Demand-side energy efficiency in industrial facilities,Energy Efficiency,medium,52
+AMS-I.F.,Renewable electricity generation for captive use,Renewable Energy,medium,60
+AMS-III.AU,Methane recovery and combustion,Waste,medium,62
+ACM0006,Electricity and heat supply from biomass,Renewable Energy,medium,63
+AMS-III.Z,Fuel switch in cooking and heating,Energy Efficiency,medium,55
+AR-AMS0007,Afforestation and reforestation of degraded land,Forestry,low,74
+ACM0022,Alternative waste treatment processes,Waste,medium,58
+AMS-III.C.,Emission reductions by low-GHG vehicles,Transport,high,38
+ACM0012,Waste management,Waste,medium,56
+VM0033,Tidal wetland and seagrass restoration,Forestry,low,82
+AM0029,Grid-connected electricity generation from biomass,Renewable Energy,medium,60
+AMS-I.E.,Switch from non-renewable biomass,Energy Efficiency,medium,54
+VM0044,Sustainable grassland management,Agriculture,medium,63
+AMS-III.F.,Avoidance of methane from biomass decay,Waste,medium,58
+VM0037,Soil organic carbon in croplands,Agriculture,medium,61
+AMS-II.D.,Energy efficiency and fuel switching in industrial facilities,Energy Efficiency,medium,52
+ACM0017,Steam system efficiency improvements,Energy Efficiency,medium,56
+VM0038,Electric vehicle charging infrastructure,Transport,high,40
